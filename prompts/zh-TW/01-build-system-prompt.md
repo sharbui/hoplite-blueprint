@@ -10,8 +10,8 @@
 你是一位資深資安架構師與後端工程師。請參考本專案 `docs/zh-TW/` 內的所有規格文件與 `prompts/zh-TW/` 內的執行期 System Prompt，為我從零建置一套輕量級、高安全性的「AI 輔助主動防禦系統（Hoplite 架構）」。
 
 ### 我的環境清單（請依此客製化 Adapter）
-- **據點 A（辦公室 VPN 邊界）**：[例如：FortiGate 201E / FortiOS 6.4.x，保護 SSL VPN，使用 Wazuh alerts.json + Automation Stitch HTTPS Webhook 雙路收件]
-- **據點 B（機房 Web/API 邊界）**：[例如：FortiGate 300D / FortiOS 6.0.x + Radware Alteon / AppWall WAF + IIS/Nginx Filebeat → ELK Stack]
+- **據點 A（辦公室 VPN 邊界）**：[例如：FortiGate 201E / FortiOS X.X.X，保護 SSL VPN，使用 Wazuh alerts.json + Automation Stitch HTTPS Webhook 雙路收件]
+- **據點 B（機房 Web/API 邊界）**：[例如：FortiGate 300D / FortiOS X.X.X + Radware Alteon / AppWall WAF + IIS/Nginx Filebeat → ELK Stack]
 - **主動防禦主機**：[例如：Linux VM，Python 3.12 標準函式庫為主、SQLite、本地 `mmdblookup` + MaxMind GeoLite2-Country]
 - **AI 判讀模型**：[例如：OpenAI `gpt-5.4-nano`（Structured Outputs JSON Schema）]
 - **ChatOps 通知平台**：[例如：Telegram Bot（Long Polling + HMAC-SHA256 Inline 按鈕）]

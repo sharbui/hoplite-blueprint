@@ -26,8 +26,8 @@
 
 | 層級 | 參考設備／軟體範例 | 扮演角色 |
 |---|---|---|
-| **總部邊界（HQ）** | FortiGate 201E（FortiOS 6.4.x） | SSL VPN 閘道；雙路告警來源（Wazuh + Automation Stitch Webhook）與位址群組封鎖 |
-| **機房邊界（IDC）** | FortiGate 300D（FortiOS 6.0.x） | 對外 Web / API 邊界防火牆；單一 IP 與受控 `/24` 封鎖 |
+| **總部邊界（HQ）** | FortiGate 201E（FortiOS X.X.X） | SSL VPN 閘道；雙路告警來源（Wazuh + Automation Stitch Webhook）與位址群組封鎖 |
+| **機房邊界（IDC）** | FortiGate 300D（FortiOS X.X.X） | 對外 Web / API 邊界防火牆；單一 IP 與受控 `/24` 封鎖 |
 | **網站應用防火牆** | Radware Alteon + AppWall | Inline WAF，透過 Syslog 即時傳送安全事件至 ELK |
 | **SIEM / 日誌中心** | Wazuh + ELK Stack（Elasticsearch + Filebeat） | 集中收納 WAF、IIS/Nginx、Syslog 與 Winlogbeat 日誌 |
 | **主動防禦主機** | Linux VM（Python 3.12 標準函式庫 + SQLite + `mmdblookup`） | 輕量常駐服務（記憶體約 25 MB，近乎零外部套件依賴） |

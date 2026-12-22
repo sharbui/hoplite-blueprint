@@ -10,8 +10,8 @@
 You are a principal security architect and backend engineer. Using the specifications in `docs/en/` and the runtime System Prompts in `prompts/en/`, build a lightweight, production-grade AI-assisted Active Defense System following the Hoplite architecture from scratch.
 
 ### My Environment Stack (Customize Adapters Accordingly)
-- **Site A (Office VPN Perimeter)**: [e.g., FortiGate 201E / FortiOS 6.4.x protecting SSL VPN, dual-path ingestion via Wazuh alerts.json + Automation Stitch HTTPS Webhook]
-- **Site B (Data Center Web/API Perimeter)**: [e.g., FortiGate 300D / FortiOS 6.0.x + Radware Alteon / AppWall WAF + IIS/Nginx Filebeat → ELK Stack]
+- **Site A (Office VPN Perimeter)**: [e.g., FortiGate 201E / FortiOS X.X.X protecting SSL VPN, dual-path ingestion via Wazuh alerts.json + Automation Stitch HTTPS Webhook]
+- **Site B (Data Center Web/API Perimeter)**: [e.g., FortiGate 300D / FortiOS X.X.X + Radware Alteon / AppWall WAF + IIS/Nginx Filebeat → ELK Stack]
 - **Active Defense Host**: [e.g., Linux VM, Python 3.12 stdlib-first, SQLite, local `mmdblookup` + MaxMind GeoLite2-Country]
 - **AI Analyst Model**: [e.g., OpenAI `gpt-5.4-nano` with Structured Outputs JSON Schema]
 - **ChatOps Platform**: [e.g., Telegram Bot with Long Polling + HMAC-SHA256 inline buttons]

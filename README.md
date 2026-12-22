@@ -26,8 +26,8 @@ The blueprint uses the following real-world mid-enterprise stack as a concrete e
 
 | Layer | Reference Example | Role |
 |---|---|---|
-| **HQ Perimeter** | FortiGate 201E (FortiOS 6.4.x) | SSL VPN gateway; dual-path alert source (Wazuh + Automation Stitch Webhook) & address-group blocking |
-| **IDC Perimeter** | FortiGate 300D (FortiOS 6.0.x) | Edge firewall for public Web/API servers; single-IP & controlled `/24` blocking |
+| **HQ Perimeter** | FortiGate 201E (FortiOS X.X.X) | SSL VPN gateway; dual-path alert source (Wazuh + Automation Stitch Webhook) & address-group blocking |
+| **IDC Perimeter** | FortiGate 300D (FortiOS X.X.X) | Edge firewall for public Web/API servers; single-IP & controlled `/24` blocking |
 | **Web Application Firewall** | Radware Alteon + AppWall | Inline WAF emitting Syslog (`Security` events) to ELK |
 | **SIEM / Log Lake** | Wazuh + ELK Stack (Elasticsearch + Filebeat) | Centralizes WAF, IIS/Nginx, Syslog, and Winlogbeat logs |
 | **Active Defense Host** | Linux VM (Python 3.12 stdlib + SQLite + `mmdblookup`) | Lightweight daemon (~25 MB RAM, near-zero external dependencies) |

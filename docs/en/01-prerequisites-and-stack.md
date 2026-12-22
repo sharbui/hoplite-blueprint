@@ -13,12 +13,12 @@ You can adopt this topology directly or swap any component for your own firewall
 ```mermaid
 flowchart LR
     subgraph HQ["Site A: Office Perimeter (SSL VPN)"]
-        FG_HQ["FortiGate 201E<br/>(FortiOS 6.4.x)"]
+        FG_HQ["FortiGate 201E<br/>(FortiOS X.X.X)"]
         WZ["Wazuh Manager<br/>(alerts.json)"]
     end
 
     subgraph IDC["Site B: Data Center Perimeter (Web / API)"]
-        FG_IDC["FortiGate 300D<br/>(FortiOS 6.0.x)"]
+        FG_IDC["FortiGate 300D<br/>(FortiOS X.X.X)"]
         WAF["Radware Alteon + AppWall<br/>(WAF Syslog)"]
         WEB["IIS / Nginx Web Servers<br/>(Filebeat)"]
         ELK["ELK Stack<br/>(Elasticsearch Read-Only)"]
