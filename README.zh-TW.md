@@ -62,4 +62,5 @@
 
 ## 授權條款
 
-採用 MIT License — 詳見 [LICENSE](LICENSE)。
+本藍圖採用 **[創用 CC 姓名標示 4.0 國際授權條款（CC BY 4.0）](https://creativecommons.org/licenses/by/4.0/deed.zh-hant)** — 詳見 [LICENSE](LICENSE)。  
+歡迎自由分享、改作，並以此藍圖建置你自己的主動防禦系統（包含企業內部與商業用途），**僅須保留原作者署名（`sharbui`）**。

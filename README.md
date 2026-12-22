@@ -62,4 +62,5 @@ The blueprint uses the following real-world mid-enterprise stack as a concrete e
 
 ## License
 
-MIT License — see [LICENSE](LICENSE).
+Licensed under **[Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/)** — see [LICENSE](LICENSE).  
+You are free to share, adapt, and build your own active defense system from this blueprint (including commercial or internal enterprise use), provided you retain attribution to **`sharbui`**.
