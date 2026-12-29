@@ -3,7 +3,9 @@
 [English](README.md) | [繁體中文](README.zh-TW.md)
 
 > **Concept & Architecture Blueprint Repository**  
-> This repository intentionally contains **architecture specifications, operational rules, pre-flight checklists, and AI build prompts** — **not** production source code or environment-specific credentials. Anyone can take this blueprint and feed it to an AI coding agent (or engineering team) to build a tailored, production-grade active defense system for their own infrastructure.
+> This repository intentionally contains **architecture specifications, operational rules, pre-flight checklists, and AI build prompts** — **not** production source code or environment-specific credentials. Anyone can take this blueprint and feed it to an AI coding agent (or engineering team) to build a tailored, production-grade active defense system for their own infrastructure.  
+> We are living in an era where virtually any requirement can be realized — an era in which traditional hand-coding is rapidly being replaced by AI. Software development no longer works the old way, where requesters had to wait for code to be written, sent to QA, and finally deployed. The role of the developer may remain, but the way we work must change. Turning ideas and requirements into on-demand, environment-tailored implementations — and embracing open-source specifications — is the very first skill to master in this era.  
+> As for whether AI/LLMs can be fully trusted, that is a question for the next era. Right now, there is only one choice: trust them — otherwise your work and progress will simply grind to a halt.
 
 ---
 
